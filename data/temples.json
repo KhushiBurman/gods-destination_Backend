@@ -1,0 +1,120 @@
+{
+  "temples": [
+    {
+      "id": 1,
+      "name": "Shree Kashi Vishwanath Temple",
+      "state": "Uttar Pradesh",
+      "lat": 25.3105,
+      "lng": 82.9739,
+      "deity": "Shiva",
+      "opening_hours": "05:00-22:00",
+      "seasonal_tags": ["winter-friendly", "avoid-monsoon"],
+      "importance": 5,
+      "description": "Historic temple of Lord Shiva.",
+      "festivals": [
+        { "name": "Maha Shivaratri", "date": "2026-03-08", "recurrence": "YEARLY" }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Tirupati Balaji Temple",
+      "state": "Andhra Pradesh",
+      "lat": 13.6833,
+      "lng": 79.3470,
+      "deity": "Venkateswara",
+      "opening_hours": "03:00-23:00",
+      "seasonal_tags": ["avoid-summer", "monsoon-friendly"],
+      "importance": 5,
+      "description": "Major Vaishnavite pilgrimage.",
+      "festivals": [
+        { "name": "Brahmotsavam", "date": "2025-10-02", "recurrence": "YEARLY" }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Meenakshi Amman Temple",
+      "state": "Tamil Nadu",
+      "lat": 9.9197,
+      "lng": 78.1194,
+      "deity": "Meenakshi",
+      "opening_hours": "06:00-20:00",
+      "seasonal_tags": ["winter-friendly", "monsoon-friendly"],
+      "importance": 4,
+      "description": "Famous temple in Madurai.",
+      "festivals": [
+        { "name": "Chithirai Festival", "date": "2026-04-14", "recurrence": "YEARLY" }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Jagannath Temple Puri",
+      "state": "Odisha",
+      "lat": 19.8135,
+      "lng": 85.8312,
+      "deity": "Jagannath",
+      "opening_hours": "04:00-21:00",
+      "seasonal_tags": ["avoid-monsoon", "winter-friendly"],
+      "importance": 5,
+      "description": "World famous Rath Yatra.",
+      "festivals": [
+        { "name": "Rath Yatra", "date": "2025-07-03", "recurrence": "YEARLY" }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Somnath Temple",
+      "state": "Gujarat",
+      "lat": 20.8889,
+      "lng": 70.4011,
+      "deity": "Shiva",
+      "opening_hours": "06:00-22:00",
+      "seasonal_tags": ["winter-friendly", "avoid-monsoon"],
+      "importance": 4,
+      "description": "Ancient temple on the west coast.",
+      "festivals": []
+    },
+    {
+      "id": 6,
+      "name": "Golden Temple",
+      "state": "Punjab",
+      "lat": 31.6200,
+      "lng": 74.8765,
+      "deity": "Guru Granth Sahib",
+      "opening_hours": "24x7",
+      "seasonal_tags": ["all-season"],
+      "importance": 5,
+      "description": "Holiest Sikh shrine.",
+      "festivals": [
+        { "name": "Gurpurab", "date": "2025-11-15", "recurrence": "YEARLY" }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Venkateswara Temple, Dwaraka Tirumala",
+      "state": "Andhra Pradesh",
+      "lat": 16.5528,
+      "lng": 80.6356,
+      "deity": "Venkateswara",
+      "opening_hours": "06:00-21:00",
+      "seasonal_tags": ["avoid-summer"],
+      "importance": 3,
+      "description": "Regional temple with seasonal pilgrim flow.",
+      "festivals": []
+    },
+    {
+      "id": 8,
+      "name": "Vaishno Devi",
+      "state": "Jammu & Kashmir",
+      "lat": 33.1618,
+      "lng": 74.9445,
+      "deity": "Vaishno Devi",
+      "opening_hours": "24x7",
+      "seasonal_tags": ["avoid-winter", "summer-friendly"],
+      "importance": 5,
+      "description": "High-altitude pilgrimage; heavy winter closures sometimes.",
+      "festivals": [
+        { "name": "Navratri", "date": "2025-10-15", "recurrence": "YEARLY" }
+      ]
+    }
+  ]
+}
